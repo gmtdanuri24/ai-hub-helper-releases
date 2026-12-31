@@ -1,6 +1,8 @@
 # AI Hub Helper — 공개 Release 저장소
 
-이 저장소에는 AI Hub Helper(`com.aihub.helper`)의 **서명된 APK 릴리스**만 올라옵니다. 소스 코드는 포함하지 않습니다.
+[![Sponsor Kevinshim](https://img.shields.io/badge/Sponsor-Kevinshim-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/gmtdanuri24)
+
+**Kevinshim**이 만드는 무료 Android 앱 **AI Hub Helper**(`com.aihub.helper`)의 공식 릴리스 저장소입니다. 이 저장소에는 서명된 APK 릴리스만 올라오며, 소스 코드는 포함하지 않습니다.
 
 ## 최신 버전 받기
 
@@ -17,3 +19,13 @@
 
 - `SEND_SMS` 권한 없음 · 광고·분석 SDK 없음
 - 릴리스 본문에는 버전·크기·변경 요약·SHA-256과 무료 채널 안내 1줄만 기록합니다.
+- 모든 릴리스는 로그인·결제 없이 무료로 내려받습니다.
+
+## 라이선스
+
+- 이 저장소의 문서와 릴리스 메타데이터는 [MIT 라이선스](LICENSE)를 따릅니다.
+
+## 후원
+
+- 이 저장소와 앱을 무료로 유지하는 데 쓰입니다: [GitHub Sponsors — Kevinshim](https://github.com/sponsors/gmtdanuri24)
+- 후원은 순수한 응원이며, 후원 여부와 관계없이 모든 릴리스는 그대로 무료입니다.
