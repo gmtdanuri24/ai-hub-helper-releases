@@ -4,6 +4,30 @@
 
 **Kevinshim**이 만드는 무료 Android 앱 **AI Hub Helper**(`com.aihub.helper`)의 공식 릴리스 저장소입니다. 이 저장소에는 서명된 APK 릴리스만 올라오며, 소스 코드는 포함하지 않습니다.
 
+AI Hub Helper는 **AI Hub 플랫폼의 무료 본체(독립 코어)**입니다. 본체 하나만 설치해 두고, 필요할 때 필요한 기능만 골라 꽂아 쓰는 확장형 구조입니다.
+
+## AI Hub 플랫폼 — 하나만 깔면 계속 꽂아 쓰는 무료 본체
+
+> **매달 결제, 이제 지긋지긋하다. 돈 없다!!**  
+> *Tired of monthly subscriptions? Own it for $0/mo.*
+
+매달 앱마다 구독하지 말고,  
+무료 본체 하나에 필요한 기능만 꽂아 쓰세요.
+
+*Stop paying per app every month.*  
+*Install one $0 core hub, then snap on only what you need.*
+
+- **AI Hub Helper** — 월 `0원` 독립 코어 · 무탭 자체 업데이트
+- **AI Hub Field** — 오프라인 현장 문서 · HWP/HWPX 양방향
+- **AI Hub Screen** — 1탭 원격 화면 도우미 *(준비 중)*
+- **AI Hub Home** — 외장 저장소 개인 클라우드 *(준비 중)*
+
+**3대 설계 철학** — 겉은 아이폰처럼 심플하게 · 속은 안드로이드처럼 다양하게 · 수정은 리눅스처럼 자유롭게  
+*Simple like iPhone. Flexible like Android. Modifiable like Linux.*
+
+> 소비자는 이런 세심함에서 찾아오거든.  
+> *Users stay for the details you didn’t skip.*
+
 ## 최신 버전 받기
 
 - **Releases** 탭의 최신 릴리스에서 `ai-hub-helper-vX.Y.Z-signed.apk` 파일을 내려받아 설치합니다.
